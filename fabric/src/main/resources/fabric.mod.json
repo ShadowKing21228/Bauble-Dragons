@@ -3,7 +3,7 @@
   "id": "baubledragons",
   "version": "${version}",
   "name": "Bauble Dragons",
-  "description": "Integration mod with Bauble Mounts and IceandFire Community Edition",
+  "description": "Bauble Mounts integration with Ice and Fire Community Edition mod",
   "authors": [
     "ShadowKing21"
   ],

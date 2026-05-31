@@ -9,7 +9,7 @@ version = "${version}"
 displayName = "Bauble Dragons"
 authors = "ShadowKing21"
 description = '''
-Integration mod with Bauble Mounts and IceandFire Community Edition
+Bauble Mounts integration with Ice and Fire Community Edition mod
 '''
 logoFile = "assets/baubledragons/icon.png"
 
