@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "id": "baubledragons",
+  "version": "${version}",
+  "name": "Bauble Dragons",
+  "description": "Integration mod with Bauble Mounts and IceandFire Community Edition",
+  "authors": [
+    "ShadowKing21"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/bauble-dragons"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/baubledragons/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "net.shadowking21.baubledragons.fabric.BaubledragonsFabric"
+    ],
+    "client": [
+      "net.shadowking21.baubledragons.fabric.client.BaubledragonsFabricClient"
+    ]
+  },
+  "mixins": [
+    "baubledragons.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.19.2",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*",
+    "iceandfire" : "*",
+    "baublemounts" : "<2.0"
+  },
+  "suggests": {
+    "another-mod": "*"
+  }
+}

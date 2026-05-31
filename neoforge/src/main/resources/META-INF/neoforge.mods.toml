@@ -1,0 +1,46 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+#issueTrackerURL = ""
+license = "All Rights Reserved"
+
+[[mods]]
+modId = "baubledragons"
+version = "${version}"
+displayName = "Bauble Dragons"
+authors = "ShadowKing21"
+description = '''
+Integration mod with Bauble Mounts and IceandFire Community Edition
+'''
+logoFile = "assets/baubledragons/icon.png"
+
+[[dependencies.baubledragons]]
+modId = "neoforge"
+type = "required"
+versionRange = "[21,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.baubledragons]]
+modId = "minecraft"
+type = "required"
+versionRange = "[1.21.1,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.baubledragons]]
+modId = "baublemounts"
+type = "required"
+versionRange = "[0,2.0)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.baubledragons]]
+modId = "iceandfire"
+type = "required"
+versionRange = "*"
+ordering = "NONE"
+side = "BOTH"
+
+
+[[mixins]]
+config = "baubledragons.mixins.json"

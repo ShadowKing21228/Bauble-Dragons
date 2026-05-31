@@ -1,0 +1,14 @@
+{
+  "required": true,
+  "package": "net.shadowking21.baubledragons.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "minVersion": "0.8",
+  "client": [
+  ],
+  "mixins": [
+    "IAFRidingMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
