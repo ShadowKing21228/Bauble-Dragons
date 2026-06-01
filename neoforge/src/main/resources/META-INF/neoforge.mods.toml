@@ -1,6 +1,6 @@
 modLoader = "javafml"
 loaderVersion = "[2,)"
-#issueTrackerURL = ""
+issueTrackerURL = "https://github.com/ShadowKing21228/Bauble-Dragons/issues"
 license = "All Rights Reserved"
 
 [[mods]]
