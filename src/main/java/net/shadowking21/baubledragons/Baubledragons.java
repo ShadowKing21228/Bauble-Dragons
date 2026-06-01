@@ -9,10 +9,5 @@ public class Baubledragons {
 
     public static final String MODID = "baubledragons";
 
-
-    public Baubledragons() {
-        IEventBus modEventBus = FMLJavaModLoadingContext.get().getModEventBus();
-
-    }
-
+    public Baubledragons() {}
 }
