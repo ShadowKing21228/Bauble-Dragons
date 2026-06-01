@@ -27,6 +27,7 @@ subprojects {
         maven {
             url "https://cursemaven.com"
         }
+        maven { url = "https://api.modrinth.com/maven" }
     }
 
     dependencies {
